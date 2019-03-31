@@ -2,7 +2,7 @@ Privacy policy "Interesting drawing free"
 
 (EN) Privacy policy
 
-This privacy policy describes how the “Interesting drawing free” application uses and protects your information. By purchasing and using this application, you automatically agree and accept the terms of its privacy policy. Before purchasing and using this application, please read the details of the privacy policy below.
+This privacy policy describes how the “Interesting drawing free” application uses and protects your information. By installing and using this application, you automatically agree and accept the terms of its privacy policy. Before installing and using this application, please read the details of the privacy policy below.
 
 Collection and use of personal data
 
@@ -20,7 +20,7 @@ If you have any questions regarding this privacy policy, please send us an email
 
 (UA) Політика конфіденційності
 
-Ця політика конфіденційності описує, як додаток “Interesting drawing free” використовує і захищає вашу інформацію. Купуючи та використовуючи цей додаток Ви автоматично погоджуєтеся і приймаєте умови його політики конфіденційності. Перед покупкою і використанням цього додатку, будь ласка, ознайомтесь з подробицями політики конфіденційності наведеної нижче.
+Ця політика конфіденційності описує, як додаток “Interesting drawing free” використовує і захищає вашу інформацію. Встановлюючи та використовуючи цей додаток Ви автоматично погоджуєтеся і приймаєте умови його політики конфіденційності. Перед встановленням і використанням цього додатку, будь ласка, ознайомтесь з подробицями політики конфіденційності наведеної нижче.
 
 Збір і використання персональних даних
 
@@ -37,7 +37,7 @@ If you have any questions regarding this privacy policy, please send us an email
 
 (RU) Политика конфиденциальности
 
-Эта политика конфиденциальности описывает, как приложение “Interesting drawing free” использует и защищает вашу информацию. Покупая и используя это приложение Вы автоматически соглашаетесь и принимаете условия его политики конфиденциальности. Перед покупкой и использованием этого приложения, пожалуйста, ознакомьтесь с подробностями политики конфиденциальности приведенной ниже.
+Эта политика конфиденциальности описывает, как приложение “Interesting drawing free” использует и защищает вашу информацию. Устанавливая и используя это приложение Вы автоматически соглашаетесь и принимаете условия его политики конфиденциальности. Перед установкой и использованием этого приложения, пожалуйста, ознакомьтесь с подробностями политики конфиденциальности приведенной ниже.
 
 Сбор и использование персональных данных
 
